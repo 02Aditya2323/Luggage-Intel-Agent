@@ -1,0 +1,1922 @@
+{
+  "metadata": {
+    "brands": [
+      "Safari",
+      "Skybags",
+      "American Tourister",
+      "VIP",
+      "Nasher Miles",
+      "Aristocrat"
+    ],
+    "total_products": 67,
+    "total_reviews": 1300,
+    "products_with_reviews": 37,
+    "model": "gemini-3.1-flash-lite-preview",
+    "generated_at": "2026-04-14T19:28:44.415679"
+  },
+  "brand_results": {
+    "Safari": {
+      "pricing": {
+        "avg_price": 2707.57,
+        "avg_mrp": 12863.14,
+        "avg_discount": 78.1
+      },
+      "ratings": {
+        "avg_rating": 4.06,
+        "total_reviews": 237,
+        "total_products": 14
+      },
+      "sentiment": {
+        "brand_sentiment_score": 6.7,
+        "brand_sentiment_label": "positive",
+        "brand_top_praises": [
+          "High value for money",
+          "Aesthetic and premium design",
+          "Smooth 360-degree mobility",
+          "Lightweight construction",
+          "Efficient internal storage"
+        ],
+        "brand_top_complaints": [
+          "Quality control and manufacturing defects",
+          "Fragile or non-sturdy telescopic handles",
+          "Inconsistent delivery/packaging quality",
+          "Faulty locking mechanisms",
+          "Material durability concerns"
+        ],
+        "brand_summary": "Safari occupies a strong niche in the Indian market as a high-value, aesthetic-focused luggage brand that appeals to cost-conscious travelers. While their designs and mobility features earn high praise, the brand is consistently held back by reliability issues and poor quality control, particularly regarding structural hardware. To improve sentiment, the brand must address recurring failures in handle and lock mechanisms to shift from a 'disposable' perception to one of long-term durability.",
+        "value_for_money_score": 9.2,
+        "positioning": "budget",
+        "aspect_scores": {
+          "wheels": 7.5,
+          "handle": 5.5,
+          "zipper": 6.5,
+          "material": 6.0,
+          "durability": 5.0,
+          "value_for_money": 9.0
+        },
+        "anomalies": [
+          "High 78.1% average discount suggests an artificial price anchoring strategy",
+          "Persistent 4.0-4.2 star ratings despite recurring critical durability and shipping complaints",
+          "Frequency of 'received used/scratched' units indicates supply chain or return-processing issues"
+        ]
+      },
+      "products": [
+        {
+          "product_id": "B097GPCTDF",
+          "title": "Safari Thorium Royale 8 Wheels 66cm Medium Size Trolley Bag Hard Case Checkin Polycarbonate Luggage, TSA Lock, Wet Pouch Organized Interior, Suitcase for Travel, Trolley Bags for Travel, Gun Metal",
+          "price": 3179.0,
+          "mrp": 12999.0,
+          "discount_pct": 75.5,
+          "rating": 4.1,
+          "review_count": 49,
+          "sentiment": {
+            "sentiment_score": 6.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Aesthetic and premium look",
+              "Useful internal storage features (wet pouch/compartment straps)",
+              "Lightweight and maneuverable",
+              "Value for money at the provided price point"
+            ],
+            "top_complaints": [
+              "Issues with product durability (broken handles, cracked shells)",
+              "Poor packaging and delivery experience (received dirty or damaged items)",
+              "Inconsistency in features (missing pouches, incorrect colors)",
+              "Locking mechanism malfunctions and wheel noise/performance"
+            ],
+            "aspect_scores": {
+              "wheels": 5.5,
+              "handle": 4.0,
+              "zipper": 7.0,
+              "material": 5.5,
+              "durability": 4.5,
+              "value_for_money": 7.5
+            },
+            "summary": "While many customers appreciate the stylish design and functional internal organization of the Safari Thorium trolley, the overall experience is marred by significant quality control and durability concerns. A high frequency of reports regarding damaged arrivals, faulty handles, and unresponsive customer service suggests inconsistent manufacturing standards.",
+            "review_count_used": 49
+          }
+        },
+        {
+          "product_id": "B097JLP1SV",
+          "title": "Safari Medium Thorium Neo 8 Wheels 66 Cm Check-in Trolley Bag Hard Case Polycarbonate 360 Degree Wheeling System Luggage, Trolley Bags for Travel, Suitcase for Travel, Black",
+          "price": 2499.0,
+          "mrp": 9800.0,
+          "discount_pct": 74.5,
+          "rating": 4.0,
+          "review_count": 48,
+          "sentiment": {
+            "sentiment_score": 7.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Smooth and maneuverable 8-wheel 360-degree system",
+              "Stylish and modern design",
+              "High value for money at the current price point",
+              "Sturdy and durable hard-shell material"
+            ],
+            "top_complaints": [
+              "Flimsy or non-sturdy telescopic handle",
+              "Inconsistency between product photos and physical appearance (wheels/size)",
+              "Issues with locking mechanisms and zipper quality",
+              "Balance and stability issues when standing"
+            ],
+            "aspect_scores": {
+              "wheels": 8.5,
+              "handle": 4.5,
+              "zipper": 6.0,
+              "material": 7.5,
+              "durability": 6.5,
+              "value_for_money": 8.0
+            },
+            "summary": "The Safari Thorium Neo is widely regarded as a stylish and highly functional travel companion that offers great value for casual travelers. However, potential buyers should be aware of recurring quality concerns regarding the telescopic handle mechanism and occasional discrepancies between advertised product photos and the delivered item.",
+            "review_count_used": 48
+          }
+        },
+        {
+          "product_id": "B097GR45SS",
+          "title": "Safari Pentagon Pro 8 Wheels 66cm Medium Size Trolley Bag, Hard Case Polypropylene, 360º Wheeling Check in Luggage, Suitcase for Travel, Trolley Bags for Travel, Luxury Beige",
+          "price": 2299.0,
+          "mrp": 10999.0,
+          "discount_pct": 79.1,
+          "rating": 4.2,
+          "review_count": 47,
+          "sentiment": {
+            "sentiment_score": 7.4,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "High build quality and sturdy material",
+              "Smooth and easy 360-degree maneuverability",
+              "Excellent value for money",
+              "Sleek and premium aesthetic design"
+            ],
+            "top_complaints": [
+              "Issues with lock functionality and accessibility",
+              "Cosmetic defects like scratches or shipping damage",
+              "Discrepancy in product color compared to images",
+              "Poor packaging and delivery-related issues"
+            ],
+            "aspect_scores": {
+              "wheels": 8.5,
+              "handle": null,
+              "zipper": 4.0,
+              "material": 8.2,
+              "durability": 7.5,
+              "value_for_money": 8.8
+            },
+            "summary": "The Safari Pentagon Pro is highly regarded for its sturdy build, smooth mobility, and excellent price-to-value ratio. While most customers are satisfied, some users have reported recurring frustrations regarding locked zippers, packaging defects, and color discrepancies.",
+            "review_count_used": 47
+          }
+        },
+        {
+          "product_id": "B0F67KYF8J",
+          "title": "Safari Genius Alley Set of 3 (Cabin+ Medium + Large) Trolley Bags Hard Case Polypropylene, 4 Wheels, 360 Degree Wheeling Luggage, Travel Bag, Suitcase for Travel, Trolley Bags for Travel, Navy",
+          "price": 4799.0,
+          "mrp": 27997.0,
+          "discount_pct": 82.9,
+          "rating": 4.0,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B097BG27MD",
+          "title": "Safari Pentagon Pro 8 Wheels 55Cm Cabin Trolley Bag Hard Case Polypropylene, 360º Wheeling Carry On Luggage for Men & Women, Travel Suitcase, Cyan",
+          "price": 1869.0,
+          "mrp": 8999.0,
+          "discount_pct": 79.2,
+          "rating": 4.2,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B097BH338H",
+          "title": "Safari Pentagon Pro 8 Wheels Cabin Trolley Bag Polypropylene Hard Case, 360º Wheeling Carry on Luggage for Men & Women, Suitcase for Travel, Black, 55 cm",
+          "price": 1869.0,
+          "mrp": 8999.0,
+          "discount_pct": 79.2,
+          "rating": 4.2,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0FLYJ6H77",
+          "title": "Safari Genius Alley 66cm Medium Check-in Trolley Bag Hard Case Polypropylene, 4 Spinner Wheels, 360 Degree Wheeling Luggage, Travel Bag, Suitcase for Travel, Trolley Bags for Travel, Flintstone",
+          "price": 1999.0,
+          "mrp": 8999.0,
+          "discount_pct": 77.8,
+          "rating": 4.0,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B097JMXLT9",
+          "title": "Safari Medium Thorium Neo 8 Wheels 66 Cm Check-in Trolley Bag Hard Case Polycarbonate 360 Degree Wheeling System Luggage, Trolley Bags for Travel, Suitcase for Travel, Graphite Blue",
+          "price": 2699.0,
+          "mrp": 9800.0,
+          "discount_pct": 72.5,
+          "rating": 4.0,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B097B45LDH",
+          "title": "Safari Thorium Royale 8 Wheels 66cm Medium Size Trolley Bag Hard Case Checkin Polycarbonate Luggage, TSA Lock, Wet Pouch Organized Interior, Suitcase for Travel, Trolley Bags for Travel, Vanilla Tan",
+          "price": 3099.0,
+          "mrp": 12999.0,
+          "discount_pct": 76.2,
+          "rating": 4.1,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0F67G7R9M",
+          "title": "Safari Genius Alley Set of 3 (Cabin + Medium + Large) Trolley Bags, Hard Case Polypropylene, 4 Wheels, 360 Degree Wheeling Luggage, Suitcase for Travel, Black",
+          "price": 4799.0,
+          "mrp": 27997.0,
+          "discount_pct": 82.9,
+          "rating": 4.0,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0F67L3Y72",
+          "title": "Safari Medium Genius Alley 66cm Size Check-in Trolley Bag Hard Case Polypropylene, 4 Spinner Wheels, 360 Degree Wheeling Luggage, Travel Bag, Suitcase for Travel, Trolley Bags for Travel, Black",
+          "price": 1999.0,
+          "mrp": 8999.0,
+          "discount_pct": 77.8,
+          "rating": 4.0,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0FLYDSTRX",
+          "title": "Safari Genius Alley 75cm Large Check-in Trolley Bag Hard Case Polypropylene, 4 Spinner Wheels, 360 Degree Wheeling Luggage, Travel Bag, Suitcase for Travel, Trolley Bags for Travel, Deep Forrest",
+          "price": 2599.0,
+          "mrp": 11999.0,
+          "discount_pct": 78.3,
+          "rating": 4.0,
+          "review_count": 34,
+          "sentiment": {
+            "sentiment_score": 5.8,
+            "sentiment_label": "neutral",
+            "top_praises": [
+              "High value for money",
+              "Affordable pricing",
+              "Lightweight design",
+              "Attractive and premium look"
+            ],
+            "top_complaints": [
+              "Defective or non-functional locking mechanisms",
+              "Poor wheel quality or mismatch with product description",
+              "Fragile or wobbly handles",
+              "Receipt of scratched or previously used units"
+            ],
+            "aspect_scores": {
+              "wheels": 4.5,
+              "handle": 3.5,
+              "zipper": 4.0,
+              "material": 6.0,
+              "durability": 5.0,
+              "value_for_money": 8.5
+            },
+            "summary": "While customers generally appreciate the Safari Genius Alley for its affordability and aesthetic appeal, the product suffers from significant quality control issues regarding locking mechanisms and structural components. It is perceived as a budget-friendly option for occasional travel, but frequent travelers may find the build quality and component reliability lacking.",
+            "review_count_used": 34
+          }
+        },
+        {
+          "product_id": "B0FNDDY14W",
+          "title": "Safari Genius Theo 8 Wheels 76cm Large Size Check-in Trolley Bag, Hard Case Polycarbonate, 360 Degree Wheeling Luggage, Suitcase for Travel, Trolley Bags for Travel, Pearl Blue",
+          "price": 2699.0,
+          "mrp": 12499.0,
+          "discount_pct": 78.4,
+          "rating": 4.1,
+          "review_count": 50,
+          "sentiment": {
+            "sentiment_score": 7.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Smooth and silent 8-wheel 360-degree maneuverability",
+              "Lightweight yet spacious design",
+              "Attractive and vibrant color options",
+              "High value for money at the given price point"
+            ],
+            "top_complaints": [
+              "Issues with delivery handling resulting in scratches",
+              "Inconsistent quality control (broken parts upon arrival)",
+              "Concerns regarding material durability and handle sturdiness",
+              "Discrepancy between product description and actual material feel"
+            ],
+            "aspect_scores": {
+              "wheels": 9.2,
+              "handle": 6.5,
+              "zipper": 7.0,
+              "material": 7.2,
+              "durability": 7.0,
+              "value_for_money": 8.5
+            },
+            "summary": "Most customers are highly satisfied with the product's design, smooth mobility, and overall value, considering it a great purchase for the price. However, a segment of users reported quality control issues, including minor damage upon arrival and concerns regarding the long-term robustness of the material and handles.",
+            "review_count_used": 50
+          }
+        },
+        {
+          "product_id": "B0FLYJQLQQ",
+          "title": "Safari Genius Alley 55cm Cabin Trolley Bag Hard Case Polypropylene, 4 Spinner Wheels, 360 Degree Wheeling Carry on Luggage, Travel Bag, Suitcase, Trolley Bags, Deep Forrest",
+          "price": 1499.0,
+          "mrp": 6999.0,
+          "discount_pct": 78.6,
+          "rating": 4.0,
+          "review_count": 9,
+          "sentiment": {
+            "sentiment_score": 7.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "High value for money",
+              "Lightweight design",
+              "Smooth zippers",
+              "Attractive appearance"
+            ],
+            "top_complaints": [
+              "Concerns regarding material sturdiness",
+              "Inconsistency in wheel quality or authenticity",
+              "Delivery and pricing issues"
+            ],
+            "aspect_scores": {
+              "wheels": 6.5,
+              "handle": null,
+              "zipper": 8.5,
+              "material": 7.0,
+              "durability": 6.0,
+              "value_for_money": 8.5
+            },
+            "summary": "Customers generally perceive the Safari Genius Alley as a high-value, budget-friendly cabin bag that excels in aesthetics, weight, and zipper performance. While most are satisfied, some users have expressed skepticism regarding the long-term durability and the authenticity of the wheel components.",
+            "review_count_used": 9
+          }
+        }
+      ]
+    },
+    "Skybags": {
+      "pricing": {
+        "avg_price": 2469.96,
+        "avg_mrp": 7902.57,
+        "avg_discount": 68.2
+      },
+      "ratings": {
+        "avg_rating": 4.26,
+        "total_reviews": 263,
+        "total_products": 14
+      },
+      "sentiment": {
+        "brand_sentiment_score": 6.8,
+        "brand_sentiment_label": "positive",
+        "brand_top_praises": [
+          "Stylish and aesthetic design",
+          "Excellent value for money",
+          "Smooth and maneuverable 360-degree wheels",
+          "Lightweight and portable build",
+          "Spacious storage capacity"
+        ],
+        "brand_top_complaints": [
+          "Faulty or poor quality zippers",
+          "Inconsistent quality control and durability",
+          "Fragile or unstable handle mechanisms",
+          "Shipping issues (wrong colors, damaged items)",
+          "Misleading product descriptions and size discrepancies"
+        ],
+        "brand_summary": "Skybags maintains a strong market position on Amazon India by offering stylish, lightweight, and highly affordable luggage that resonates with casual travelers. While the brand is perceived as providing great value for money, recurring technical failures in hardware components like zippers, locks, and handles significantly undermine long-term customer trust. Addressing these quality control issues and ensuring consistent product delivery is critical for the brand to move beyond its current 'value' perception.",
+        "value_for_money_score": 8.5,
+        "positioning": "budget",
+        "aspect_scores": {
+          "wheels": 7.5,
+          "handle": 5.0,
+          "zipper": 3.5,
+          "material": 6.0,
+          "durability": 5.5,
+          "value_for_money": 8.5
+        },
+        "anomalies": [
+          "High average star ratings (4.26) despite frequent, recurring reports of critical component failure like zippers and locks",
+          "Significant gap between high average MRP and aggressive discounting (68.2%) suggesting a pricing strategy aimed at perceived value",
+          "Widespread customer suspicions regarding product authenticity and warranty documentation for online-exclusive inventory"
+        ]
+      },
+      "products": [
+        {
+          "product_id": "B0C8ZD8KNP",
+          "title": "Skybags Medium ABS Trooper Size Hardshell Luggage (65 Cm) | Printed Luggage Inline Trolley Bag with 4 Wheels and Resetable Combination Lock | Unisex, Green",
+          "price": 2699.0,
+          "mrp": 9100.0,
+          "discount_pct": 70.3,
+          "rating": 4.2,
+          "review_count": 40,
+          "sentiment": {
+            "sentiment_score": 6.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Lightweight and portable design",
+              "Stylish aesthetics and attractive colors",
+              "Good value for money",
+              "Smooth and silent 360-degree wheels"
+            ],
+            "top_complaints": [
+              "Faulty or poor quality zippers",
+              "Loose or unstable handle mechanism",
+              "Inconsistent sizing compared to description",
+              "Shipping and delivery issues (incorrect items or damage)"
+            ],
+            "aspect_scores": {
+              "wheels": 8.5,
+              "handle": 4.0,
+              "zipper": 3.5,
+              "material": 7.0,
+              "durability": 5.5,
+              "value_for_money": 7.5
+            },
+            "summary": "Customers generally appreciate the stylish design and lightweight build of the Skybags Trooper, noting it as a good value option for casual travel. However, significant concerns remain regarding the reliability of hardware components like zippers and handles, alongside reports of inconsistent quality control.",
+            "review_count_used": 40
+          }
+        },
+        {
+          "product_id": "B07HCRSLFY",
+          "title": "Skybags Rubik Polyester 78 Cms Softsided Large check-in luggage",
+          "price": 3099.0,
+          "mrp": 9050.0,
+          "discount_pct": 65.8,
+          "rating": 4.3,
+          "review_count": 10,
+          "sentiment": {
+            "sentiment_score": 7.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "High overall product quality",
+              "Durable construction",
+              "Good storage capacity",
+              "Premium aesthetic appeal"
+            ],
+            "top_complaints": [
+              "Inaccurate country of origin information",
+              "Subpar wheel performance",
+              "Lack of expected quality refinement"
+            ],
+            "aspect_scores": {
+              "wheels": 4.0,
+              "handle": null,
+              "zipper": 8.0,
+              "material": 8.5,
+              "durability": 8.0,
+              "value_for_money": 8.5
+            },
+            "summary": "Customers generally perceive the Skybags Rubik as a durable, high-quality, and premium-looking product that offers great value for money. However, the experience is occasionally marred by concerns regarding misleading origin labeling and inconsistent wheel quality.",
+            "review_count_used": 10
+          }
+        },
+        {
+          "product_id": "B0C8ZY4579",
+          "title": "Skybags Cabin Stroke Abs Hardshell Luggage (55 Cm) | Printed Luggage 4 Wheel Inline Trolley Bag with 8 Wheels and in-Built Combination Lock | Unisex, Blue and White, Small",
+          "price": 1649.0,
+          "mrp": 4450.0,
+          "discount_pct": 62.9,
+          "rating": 4.2,
+          "review_count": 43,
+          "sentiment": {
+            "sentiment_score": 7.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Stylish and premium aesthetic appeal",
+              "Excellent value for money",
+              "Smooth and easy 360-degree wheel mobility",
+              "Lightweight design",
+              "User-friendly TSA lock system"
+            ],
+            "top_complaints": [
+              "Weak shell or material durability",
+              "Issues with zipper quality",
+              "Received damaged, scratched, or wrong colored items",
+              "Poor quality control during delivery"
+            ],
+            "aspect_scores": {
+              "wheels": 9.0,
+              "handle": null,
+              "zipper": 6.0,
+              "material": 6.5,
+              "durability": 6.0,
+              "value_for_money": 9.5
+            },
+            "summary": "Customers are highly satisfied with the stylish appearance, value, and smooth wheel performance of this Skybags luggage. However, there are recurring concerns regarding inconsistent quality control, including reports of scratches, thin shell material, and weak zippers.",
+            "review_count_used": 43
+          }
+        },
+        {
+          "product_id": "B0CPSW5WJ5",
+          "title": "Skybags Cabin Paratrip Hard Luggage (55 cm) | Polypropylene Luggage Trolley with 8 Spinner Wheels| Purple Oppulence | Unisex",
+          "price": 1699.0,
+          "mrp": 7060.0,
+          "discount_pct": 75.9,
+          "rating": 4.4,
+          "review_count": 45,
+          "sentiment": {
+            "sentiment_score": 7.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Aesthetic and stylish design",
+              "Lightweight and handy for travel",
+              "Smooth 8-spinner wheel movement",
+              "Good overall build quality for the price"
+            ],
+            "top_complaints": [
+              "Inconsistent quality/durability concerns",
+              "Product size is smaller than expected",
+              "Issues with zippers (broken or missing)",
+              "Discrepancies in product color versus photos"
+            ],
+            "aspect_scores": {
+              "wheels": 9.0,
+              "handle": null,
+              "zipper": 4.5,
+              "material": 6.0,
+              "durability": 5.5,
+              "value_for_money": 7.5
+            },
+            "summary": "Customers generally appreciate the aesthetic appeal, lightweight design, and smooth mobility of the Skybags Cabin luggage. However, recurring reports of zipper failures and concerns regarding long-term durability suggest inconsistent manufacturing quality that detracts from the overall value.",
+            "review_count_used": 45
+          }
+        },
+        {
+          "product_id": "B0FQ2W6RPW",
+          "title": "Skybags Lush Medium Size Hard Luggage (81cm) | Printed Luggage Trolley with 8 Wheels and TSA Lock | Lime-Blue | Unisex",
+          "price": 2349.0,
+          "mrp": 6940.0,
+          "discount_pct": 66.2,
+          "rating": 4.2,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0D9P1LQ13",
+          "title": "Skybags Cabin Acrylonitrile Butadiene Styrene (Abs) Trooper Hard Luggage (55Cm) | Luggage Trolley with 4 Spinner Wheels and Resettable Combination Lock | Black Medium",
+          "price": 2399.0,
+          "mrp": 6825.0,
+          "discount_pct": 64.8,
+          "rating": 4.2,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0FQ2X816Z",
+          "title": "Skybags Lush Medium Size Hard Luggage (81cm) | Printed Luggage Trolley with 8 Wheels and TSA Lock | Green-Blue | Unisex",
+          "price": 2599.0,
+          "mrp": 6940.0,
+          "discount_pct": 62.6,
+          "rating": 4.2,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B073JWDLXZ",
+          "title": "Skybags Rubik Polyester 68 Cms Blue Softsided Check-in Luggage (STRUW68EBLU)",
+          "price": 2499.0,
+          "mrp": 7790.0,
+          "discount_pct": 67.9,
+          "rating": 4.3,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0C8ZFXCB6",
+          "title": "Skybags Cabin Trooper 55 Cms Small Abs Hardshellsided 4 Wheels Spinner Printed Luggage/Inline Suitcase/Trolley Back (Pale Green), Large",
+          "price": 2021.54,
+          "mrp": 6825.0,
+          "discount_pct": 70.4,
+          "rating": 4.2,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B07Z9WGXZD",
+          "title": "Skybags Rubik Polyester 68 Cms Softsided Check-in Luggage (RED)",
+          "price": 2749.0,
+          "mrp": 7790.0,
+          "discount_pct": 64.7,
+          "rating": 4.3,
+          "review_count": 33,
+          "sentiment": {
+            "sentiment_score": 7.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Good overall quality and durability for the price",
+              "Attractive and bright color aesthetic",
+              "Great value for money",
+              "Spacious and convenient for travel"
+            ],
+            "top_complaints": [
+              "Durability concerns with wheels breaking during use",
+              "Inconsistency in build quality compared to store-bought items",
+              "Issues with lock reliability",
+              "Discrepancies between website images and actual product appearance"
+            ],
+            "aspect_scores": {
+              "wheels": 6.5,
+              "handle": null,
+              "zipper": 6.0,
+              "material": 7.5,
+              "durability": 6.0,
+              "value_for_money": 8.5
+            },
+            "summary": "Most customers are highly satisfied with the product's aesthetic and value, frequently citing it as a practical choice for travel. However, a minority of users reported significant quality control issues regarding wheel stability and lock functionality, raising concerns about product authenticity.",
+            "review_count_used": 33
+          }
+        },
+        {
+          "product_id": "B0FFB9M337",
+          "title": "Skybags Streax | Check-in Trolley Bag, 76 Cm, Large Hardside Luggage | 8 Wheels Spinner, Combination Lock | Polypropylene | Suitcase for Travel | 5 Year International Warranty | Black",
+          "price": 2549.0,
+          "mrp": 9000.0,
+          "discount_pct": 71.7,
+          "rating": 4.1,
+          "review_count": 45,
+          "sentiment": {
+            "sentiment_score": 6.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Good value for money",
+              "Spacious design",
+              "Sturdy outer shell",
+              "Lightweight and easy to maneuver"
+            ],
+            "top_complaints": [
+              "Defective or non-functional locks",
+              "Issues with incorrect color delivery",
+              "Poor zipper quality",
+              "Fragile or non-smooth telescopic handle",
+              "Incomplete warranty documentation"
+            ],
+            "aspect_scores": {
+              "wheels": 7.5,
+              "handle": 4.0,
+              "zipper": 3.5,
+              "material": 6.0,
+              "durability": 6.5,
+              "value_for_money": 8.0
+            },
+            "summary": "The Skybags Streax trolley is widely regarded as a budget-friendly and spacious option that offers decent durability for the price. However, customers frequently report significant frustrations regarding faulty locks, poor handle mechanics, and inconsistencies in order fulfillment such as receiving the wrong color.",
+            "review_count_used": 45
+          }
+        },
+        {
+          "product_id": "B0G6F1SC7T",
+          "title": "Skybags Splash Trolley Bag 55, 65 & 75cm | Cabin, Check-in | Printed Hard Luggage | Smooth 8-Wheel Suitcase | Combination Lock with Sturdy Zipper | 5 Years International Warranty - Unisex",
+          "price": null,
+          "mrp": 8066.0,
+          "discount_pct": null,
+          "rating": 4.3,
+          "review_count": 47,
+          "sentiment": {
+            "sentiment_score": 5.8,
+            "sentiment_label": "neutral",
+            "top_praises": [
+              "Lightweight design",
+              "Smooth 360-degree wheels",
+              "Stylish and attractive color options",
+              "Spacious for short-term travel"
+            ],
+            "top_complaints": [
+              "Inaccurate size dimensions",
+              "Poor durability and structural integrity",
+              "Frequent zipper and lock malfunctions",
+              "High susceptibility to scratches and surface damage",
+              "Concerns regarding authenticity and missing warranty documentation"
+            ],
+            "aspect_scores": {
+              "wheels": 7.5,
+              "handle": 6.5,
+              "zipper": 4.0,
+              "material": 5.0,
+              "durability": 4.5,
+              "value_for_money": 5.5
+            },
+            "summary": "While customers appreciate the lightweight build and smooth mobility of the Skybags trolley, there is significant inconsistency regarding product durability and sizing. Many users reported issues with fragile zippers, material scratches, and concerns over receiving potentially non-genuine or damaged units.",
+            "review_count_used": 47
+          }
+        },
+        {
+          "product_id": "B07Z9WKSKK",
+          "title": "Skybags Rubik Polyester 78 cms Red Softsided Check-in Luggage (Rubik)",
+          "price": 3099.0,
+          "mrp": 9050.0,
+          "discount_pct": 65.8,
+          "rating": 4.3,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0CPSVG6B2",
+          "title": "Skybags Large Paratrip Size Hard Luggage (79 Cm) | Polypropylene Luggage Trolley with 8 Spinner Wheels| Bumblebee| Unisex, Yellow",
+          "price": 2699.0,
+          "mrp": 11750.0,
+          "discount_pct": 77.0,
+          "rating": 4.4,
+          "review_count": 0,
+          "sentiment": {}
+        }
+      ]
+    },
+    "American Tourister": {
+      "pricing": {
+        "avg_price": 3526.27,
+        "avg_mrp": 10092.73,
+        "avg_discount": 64.8
+      },
+      "ratings": {
+        "avg_rating": 4.17,
+        "total_reviews": 288,
+        "total_products": 11
+      },
+      "sentiment": {
+        "brand_sentiment_score": 6.7,
+        "brand_sentiment_label": "neutral",
+        "brand_top_praises": [
+          "Lightweight design",
+          "High value for money",
+          "Smooth 360-degree wheel mobility",
+          "Attractive and aesthetic appearance",
+          "Spacious interior capacity"
+        ],
+        "brand_top_complaints": [
+          "Inconsistent quality control",
+          "Fragile or rattling handle mechanisms",
+          "Durability issues with shells and zippers",
+          "Defective TSA locks",
+          "Poor after-sales and service experience"
+        ],
+        "brand_summary": "American Tourister maintains a strong market presence in India by offering highly aesthetic and lightweight luggage at competitive price points. However, the brand suffers from recurring structural quality concerns, particularly regarding handle integrity and shell durability. While customers value the mobility and design, the brand's reputation is increasingly challenged by inconsistent quality control and unreliable after-sales support.",
+        "value_for_money_score": 8.5,
+        "positioning": "budget",
+        "aspect_scores": {
+          "wheels": 8.5,
+          "handle": 4.5,
+          "zipper": 5.0,
+          "material": 5.5,
+          "durability": 5.0,
+          "value_for_money": 8.5
+        },
+        "anomalies": [
+          "High average star rating (4.17) contrasts sharply with frequent reports of structural failures and defective hardware",
+          "High discount levels (64.8%) suggest an aggressive pricing strategy that may be masking underlying manufacturing cost-cutting",
+          "Repeated complaints of 'counterfeit' or 'used' items being delivered as new"
+        ]
+      },
+      "products": [
+        {
+          "product_id": "B0F5HGLC5Q",
+          "title": "American Tourister Liftoff+ | Small Size Cabin Trolley Bag (55 cm) for Travel | 360° 8 Wheel Travel Luggage | Hard Case Polypropylene (PP) Suitcase | Mounted TSA Lock | Dark Olive",
+          "price": 2799.0,
+          "mrp": 7500.0,
+          "discount_pct": 62.7,
+          "rating": 4.1,
+          "review_count": 47,
+          "sentiment": {
+            "sentiment_score": 5.8,
+            "sentiment_label": "neutral",
+            "top_praises": [
+              "Lightweight design",
+              "Aesthetically pleasing colors and appearance",
+              "Smooth 360-degree wheel mobility",
+              "Spacious interior for short-to-medium trips"
+            ],
+            "top_complaints": [
+              "Handle durability and mechanical issues",
+              "Fragile or thin shell material prone to dents",
+              "Poor after-sales service and warranty support",
+              "Inconsistent quality control (defective locks/stitching)"
+            ],
+            "aspect_scores": {
+              "wheels": 8.0,
+              "handle": 4.5,
+              "zipper": 5.0,
+              "material": 5.5,
+              "durability": 5.0,
+              "value_for_money": 6.0
+            },
+            "summary": "While customers appreciate the stylish design and lightweight build for occasional travel, significant concerns regarding handle robustness and shell durability persist. The overall experience is frequently marred by inconsistent quality control and frustrating after-sales service experiences.",
+            "review_count_used": 47
+          }
+        },
+        {
+          "product_id": "B0F5HQQ361",
+          "title": "American Tourister Ivy 2.0 | Large Size Check-in Trolley Bag (79 cm) | 360° 8 Wheel Travel Luggage | Hard Case Polypropylene (PP) Suitcase | Combination Lock | Black",
+          "price": 3599.0,
+          "mrp": 9950.0,
+          "discount_pct": 63.8,
+          "rating": 4.2,
+          "review_count": 45,
+          "sentiment": {
+            "sentiment_score": 6.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "High value for money at this price point",
+              "Generous storage capacity",
+              "Lightweight design",
+              "Attractive color options"
+            ],
+            "top_complaints": [
+              "Poor scratch resistance on the outer shell",
+              "Fragile or jamming zippers",
+              "Wobbly or flimsy handle mechanism",
+              "Quality control issues like receiving defective or damaged units"
+            ],
+            "aspect_scores": {
+              "wheels": 5.5,
+              "handle": 4.5,
+              "zipper": 3.5,
+              "material": 5.0,
+              "durability": 6.0,
+              "value_for_money": 8.5
+            },
+            "summary": "The American Tourister Ivy 2.0 is widely regarded as a budget-friendly, spacious option that offers good value for casual travelers. However, inconsistent quality control and concerns regarding the durability of zippers, handles, and the scratch-prone exterior surface remain significant pain points for many users.",
+            "review_count_used": 45
+          }
+        },
+        {
+          "product_id": "B0F5HM58RR",
+          "title": "American Tourister Liftoff+ | Large Size Check-in Trolley Bag (79 cm) for Travel | 360° 8 Wheel Travel Luggage | Hard Case Polypropylene (PP) Suitcase | Mounted TSA Lock | Spa Blue",
+          "price": 3799.0,
+          "mrp": 9800.0,
+          "discount_pct": 61.2,
+          "rating": 4.1,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0CW9T2Y43",
+          "title": "American Tourister Icor | Small Size Cabin Trolley Bag (58 cm) | 360° 4 Wheel Travel Luggage | Soft Case Polyester Expandable Suitcase | Mounted Combination Lock | Teal",
+          "price": 2799.0,
+          "mrp": 7390.0,
+          "discount_pct": 62.1,
+          "rating": 4.2,
+          "review_count": 10,
+          "sentiment": {
+            "sentiment_score": 8.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "High quality zippers",
+              "Lightweight and practical design",
+              "Good value for money",
+              "Smooth mobility of wheels"
+            ],
+            "top_complaints": [
+              "Poor delivery associate behavior",
+              "Lack of flexible handles",
+              "Missing bottom support brackets",
+              "Concerns regarding build quality cost-cutting"
+            ],
+            "aspect_scores": {
+              "wheels": 9.0,
+              "handle": 3.0,
+              "zipper": 9.5,
+              "material": 7.0,
+              "durability": 6.5,
+              "value_for_money": 8.5
+            },
+            "summary": "Customers are generally satisfied with the luggage's functionality, aesthetics, and excellent value for the price. While the product quality is praised by most, there are notable concerns regarding handle design and a significant grievance regarding delivery service standards.",
+            "review_count_used": 10
+          }
+        },
+        {
+          "product_id": "B0F5HN796Y",
+          "title": "American Tourister Liftoff+ | Large Size Check-in Trolley Bag (79 cm) for Travel | 360° 8 Wheel Travel Luggage | Hard Case Polypropylene (PP) Suitcase | Mounted TSA Lock | Midnight Blue",
+          "price": 3799.0,
+          "mrp": 9800.0,
+          "discount_pct": 61.2,
+          "rating": 4.1,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0D62PN1J9",
+          "title": "American Tourister Instavibe 79 CM Trolley Bag for Travel Large Polypropelene Suitcase with Mounted TSA Lock, Double Wheels, Flexi Packing Straps, and Side Hooks for Men & Women - Sky Blue",
+          "price": 3899.0,
+          "mrp": 10890.0,
+          "discount_pct": 64.2,
+          "rating": 4.3,
+          "review_count": 10,
+          "sentiment": {
+            "sentiment_score": 8.5,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "High durability and long-term performance",
+              "Lightweight yet spacious design",
+              "Smooth 360-degree mobility",
+              "Premium build quality and aesthetic appeal"
+            ],
+            "top_complaints": [
+              "Potential for rubber coating on wheels to wear off over time",
+              "Large size can be difficult to fit in small car trunks",
+              "Inconsistent color delivery",
+              "Subjective concerns regarding material strength"
+            ],
+            "aspect_scores": {
+              "wheels": 8.0,
+              "handle": null,
+              "zipper": 9.0,
+              "material": 8.5,
+              "durability": 8.5,
+              "value_for_money": 9.5
+            },
+            "summary": "The American Tourister Instavibe is widely regarded as a high-value, durable, and spacious luggage solution suitable for long-haul travel. While most customers are highly satisfied with its mobility and design, some noted minor issues with color accuracy and long-term wheel wear.",
+            "review_count_used": 10
+          }
+        },
+        {
+          "product_id": "B0D633NS5R",
+          "title": "Kamiliant American Tourister Harrier | Trolley Bag Check-in Large Size (79 cms) for Travel| Hard Case Polypropylene (PP) Suitcase | 360° 4-Wheel Luggage Trolley | Combination Lock | Slate Grey",
+          "price": 2399.0,
+          "mrp": 12200.0,
+          "discount_pct": 80.3,
+          "rating": 4.1,
+          "review_count": 45,
+          "sentiment": {
+            "sentiment_score": 6.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "High value for money at this price point",
+              "Lightweight design",
+              "Attractive and stylish appearance",
+              "Sturdy construction for the price"
+            ],
+            "top_complaints": [
+              "Locking mechanism issues and lack of instructions",
+              "Flimsy or low-quality interior zippers",
+              "Concerns regarding build quality (scratches, uneven surfaces)",
+              "Poor delivery experiences and damaged packaging"
+            ],
+            "aspect_scores": {
+              "wheels": 8.0,
+              "handle": 4.0,
+              "zipper": 3.0,
+              "material": 6.0,
+              "durability": 6.5,
+              "value_for_money": 8.5
+            },
+            "summary": "The Kamiliant Harrier is widely regarded as a budget-friendly and stylish travel option that offers good value for casual users. However, customers frequently report frustrations with the locking system, fragile internal zippers, and inconsistent quality control regarding the product's finish.",
+            "review_count_used": 45
+          }
+        },
+        {
+          "product_id": "B0CW9VLDKD",
+          "title": "American Tourister Icor | Large Size Check-in Trolley Bag (82 cm) | 360° 4 Wheel Travel Luggage | Soft Case Polyester Expandable Suitcase | Mounted Combination Lock | Black",
+          "price": 3999.0,
+          "mrp": 10500.0,
+          "discount_pct": 61.9,
+          "rating": 4.2,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B073XL1C3W",
+          "title": "American Tourister Jamaica 58CM Wine RED Soft Suitcase 4 Wheel (27O (0) 70 001)",
+          "price": 2299.0,
+          "mrp": 7500.0,
+          "discount_pct": 69.3,
+          "rating": 4.2,
+          "review_count": 46,
+          "sentiment": {
+            "sentiment_score": 6.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Attractive wine red aesthetic and color",
+              "Generous storage capacity",
+              "Lightweight design",
+              "Smooth 4-wheel maneuverability"
+            ],
+            "top_complaints": [
+              "Inconsistent quality control (potential for counterfeit or used items)",
+              "Fragile locking mechanisms and handles",
+              "Discrepancies in stated vs actual product dimensions",
+              "Structural durability issues during international travel"
+            ],
+            "aspect_scores": {
+              "wheels": 7.5,
+              "handle": 4.5,
+              "zipper": 6.0,
+              "material": 7.0,
+              "durability": 5.0,
+              "value_for_money": 7.5
+            },
+            "summary": "The American Tourister Jamaica suitcase is well-regarded for its stylish design, lightweight build, and competitive pricing, making it a popular choice for budget-conscious travelers. However, buyers should be wary of significant quality control inconsistencies, including reports of defective locks, fragile handles, and the potential for receiving used or counterfeit items.",
+            "review_count_used": 46
+          }
+        },
+        {
+          "product_id": "B0D62MVWP9",
+          "title": "American Tourister Large Instavibe, 79 CM Trolley Bag for Travel Polypropelene Suitcase with Mounted TSA Lock, Double Wheels, Flexi Packing Straps, and Side Hooks for Men & Women - Black",
+          "price": 4099.0,
+          "mrp": 10890.0,
+          "discount_pct": 62.4,
+          "rating": 4.3,
+          "review_count": 38,
+          "sentiment": {
+            "sentiment_score": 7.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Smooth and convenient 4-wheel mobility",
+              "Attractive and unique design/colors",
+              "High value for money at the current price point",
+              "Lightweight and spacious for long travels"
+            ],
+            "top_complaints": [
+              "Defective or jammed TSA lock mechanisms",
+              "Misleading color representations in online photos",
+              "Issues with internal organization (lack of pockets and loose straps)",
+              "Concerns regarding material sturdiness and potential for damage during transit"
+            ],
+            "aspect_scores": {
+              "wheels": 8.5,
+              "handle": 6.0,
+              "zipper": 7.0,
+              "material": 6.5,
+              "durability": 6.0,
+              "value_for_money": 8.5
+            },
+            "summary": "Customers generally appreciate the American Tourister Instavibe for its smooth maneuverability and excellent value for money, despite the competitive price. However, inconsistent quality control regarding the TSA locks and concerns about the long-term material sturdiness remain significant pain points for some users.",
+            "review_count_used": 38
+          }
+        },
+        {
+          "product_id": "B0F5HLY8ND",
+          "title": "American Tourister Robotech | Large Size Check-in Trolley Bag (77 cm) | 360° 8 Wheel Travel Luggage | Hard Case Polycarbonate (PC) Suitcase | Recessed TSA Lock | Cadet Blue",
+          "price": 5299.0,
+          "mrp": 14600.0,
+          "discount_pct": 63.7,
+          "rating": 4.1,
+          "review_count": 47,
+          "sentiment": {
+            "sentiment_score": 6.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Good value for money",
+              "Lightweight and spacious design",
+              "Aesthetic appeal and good finish",
+              "Smooth 360-degree wheels"
+            ],
+            "top_complaints": [
+              "Poor build quality and fragile shell material",
+              "Loose, rattling, or brittle trolley handle",
+              "Issues with TSA locks or missing keys",
+              "Perceived lack of durability for international travel"
+            ],
+            "aspect_scores": {
+              "wheels": 8.0,
+              "handle": 4.5,
+              "zipper": 7.0,
+              "material": 4.0,
+              "durability": 3.5,
+              "value_for_money": 7.5
+            },
+            "summary": "While many customers appreciate the aesthetic design and lightweight nature of the bag at its price point, a significant number of users report major concerns regarding its structural integrity and long-term durability. Experiences are polarized, with some finding it excellent for standard use while others warn that it fails quickly under travel stress.",
+            "review_count_used": 47
+          }
+        }
+      ]
+    },
+    "VIP": {
+      "pricing": {
+        "avg_price": 3384.38,
+        "avg_mrp": 12562.5,
+        "avg_discount": 73.0
+      },
+      "ratings": {
+        "avg_rating": 4.15,
+        "total_reviews": 78,
+        "total_products": 8
+      },
+      "sentiment": {
+        "brand_sentiment_score": 4.7,
+        "brand_sentiment_label": "neutral",
+        "brand_top_praises": [
+          "Smooth 8-wheel maneuverability",
+          "Lightweight design",
+          "Spacious storage capacity",
+          "Stylish aesthetics",
+          "Value for money at discounted prices"
+        ],
+        "brand_top_complaints": [
+          "Inconsistent quality control and damaged arrivals",
+          "Poor build quality and material durability",
+          "Flimsy retractable handles",
+          "Stiff or faulty zippers",
+          "Misleading product specifications and fulfillment errors"
+        ],
+        "brand_summary": "VIP maintains a polarized reputation in the Indian market, where its aggressive discount strategy drives volume but often fails to meet long-term quality expectations. While the 8-wheel mobility and capacity are frequently praised, severe inconsistencies in build quality and fulfillment continue to erode customer trust. The brand serves as a budget-friendly option that currently struggles to provide a reliable premium experience.",
+        "value_for_money_score": 7.5,
+        "positioning": "mid-range",
+        "aspect_scores": {
+          "wheels": 8.0,
+          "handle": 4.5,
+          "zipper": 4.0,
+          "material": 5.0,
+          "durability": 4.5,
+          "value_for_money": 7.5
+        },
+        "anomalies": [
+          "High price-to-discount ratio (73%) suggesting artificial inflation of MRP to drive perceived value",
+          "Severe divergence in sentiment for identical model names (Unicorn Nxt) indicating batch-to-batch quality inconsistency",
+          "High ratings (4.15 average) masking significant functional complaints like stiff zippers and broken handles"
+        ]
+      },
+      "products": [
+        {
+          "product_id": "B0CBTZP3CL",
+          "title": "VIP Unicorn Nxt 8W Str 80 Cm | Check-in Polyester Soft Sided 8 Wheels Spinner Trolleys (Blue, Large)",
+          "price": 3010.0,
+          "mrp": 14990.0,
+          "discount_pct": 79.9,
+          "rating": 3.7,
+          "review_count": 6,
+          "sentiment": {
+            "sentiment_score": 4.5,
+            "sentiment_label": "neutral",
+            "top_praises": [
+              "Ample storage space",
+              "Sturdy design"
+            ],
+            "top_complaints": [
+              "Poor build/material quality",
+              "Damaged upon arrival",
+              "Stiff or hard zippers",
+              "Low-quality wheels"
+            ],
+            "aspect_scores": {
+              "wheels": 3.0,
+              "handle": 1.0,
+              "zipper": 2.0,
+              "material": 4.0,
+              "durability": 5.0,
+              "value_for_money": null
+            },
+            "summary": "Customer reception is highly polarized, with users appreciating the functional design and capacity while raising serious concerns regarding build quality and QC. Issues with broken components and stiff zippers suggest inconsistent manufacturing standards.",
+            "review_count_used": 6
+          }
+        },
+        {
+          "product_id": "B0DD3W11L4",
+          "title": "VIP Corsa Check-in 66 Cm (Medium) 8 Wheels Trolley Bags for Travel, Hard Case Lightweight Bag with Combination Lock, Tough Suitcase for Travel (Black)",
+          "price": 2309.0,
+          "mrp": 9900.0,
+          "discount_pct": 76.7,
+          "rating": 4.2,
+          "review_count": 20,
+          "sentiment": {
+            "sentiment_score": 6.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Good overall quality",
+              "Value for money",
+              "Stylish design",
+              "Lightweight build"
+            ],
+            "top_complaints": [
+              "Defective or damaged products received",
+              "Locking mechanism issues",
+              "Incorrect color or size delivered",
+              "Missing items in order",
+              "Quality control concerns"
+            ],
+            "aspect_scores": {
+              "wheels": null,
+              "handle": null,
+              "zipper": 2.0,
+              "material": 8.0,
+              "durability": 7.0,
+              "value_for_money": 8.5
+            },
+            "summary": "While many customers appreciate the VIP Corsa for its stylish design and value for money, a significant portion of users reported serious quality control issues including receiving damaged goods and incorrect orders. The product is generally well-regarded for its material quality, but consistent fulfillment errors and locking issues detract from the overall experience.",
+            "review_count_used": 20
+          }
+        },
+        {
+          "product_id": "B0D4RDWVKY",
+          "title": "VIP Large Polypropylene (Pp) Quad Active Check-in 75 Cm 8 Spinner Wheels Hardshell Trolley Bag for Travel, Hard Case Lightweight Bag with Combination Lock, Tough Suitcase for Travel (Black) ()",
+          "price": 3379.0,
+          "mrp": 12600.0,
+          "discount_pct": 73.2,
+          "rating": 4.3,
+          "review_count": 45,
+          "sentiment": {
+            "sentiment_score": 7.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Smooth and maneuverable 8-wheel system",
+              "Lightweight and stylish design",
+              "Value for money at the current price point",
+              "Sturdy build for short trips"
+            ],
+            "top_complaints": [
+              "Lack of internal organization/pockets",
+              "Flimsy retractable handle",
+              "Inconsistent warranty information",
+              "Prone to surface scratches and material softness"
+            ],
+            "aspect_scores": {
+              "wheels": 9.2,
+              "handle": 5.5,
+              "zipper": 7.8,
+              "material": 7.0,
+              "durability": 7.5,
+              "value_for_money": 8.0
+            },
+            "summary": "Customers generally appreciate the VIP Quad Active trolley for its smooth 8-wheel mobility, lightweight design, and overall value for short-duration travel. However, some users report dissatisfaction regarding the lack of internal organizers, flimsy handles, and potential issues with surface durability.",
+            "review_count_used": 45
+          }
+        },
+        {
+          "product_id": "B0D4RD23TM",
+          "title": "VIP Polypropylene (Pp) Quad Active Check-in 75 Cm 8 Spinner Wheels Hardshell Trolley Bag for Travel, Hard Case Lightweight Bag with Combination Lock, Tough Suitcase for Travel (Blue) (Large)",
+          "price": 3270.0,
+          "mrp": 12600.0,
+          "discount_pct": 74.0,
+          "rating": 4.3,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0D4RYN3GR",
+          "title": "VIP Polypropylene (PP) Quad Active Check-in 66 Cm (Medium) 8 Spinner Wheels Trolley Bags for Travel, Hard Case Lightweight Bag with Combination Lock, Tough Suitcase for Travel (Red)",
+          "price": 2719.0,
+          "mrp": 10090.0,
+          "discount_pct": 73.1,
+          "rating": 4.3,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0CBTXMRKF",
+          "title": "VIP Unicorn Nxt 8W Str 80 Cm | Check-in Polyester Soft Sided 8 Wheels Spinner Trolleys (Maroon, Large)",
+          "price": 3990.0,
+          "mrp": 14990.0,
+          "discount_pct": 73.4,
+          "rating": 4.8,
+          "review_count": 5,
+          "sentiment": {
+            "sentiment_score": 8.5,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Spacious design",
+              "Strong and durable build quality",
+              "Functional internal document organization",
+              "Aesthetically pleasing"
+            ],
+            "top_complaints": [
+              "Size may be too large for some users"
+            ],
+            "aspect_scores": {
+              "wheels": null,
+              "handle": null,
+              "zipper": 10.0,
+              "material": 9.0,
+              "durability": 9.0,
+              "value_for_money": null
+            },
+            "summary": "Customers are highly satisfied with the product's sturdy construction and thoughtful internal storage features. While the quality is praised, potential buyers should note that the large size may be excessive for some travel needs.",
+            "review_count_used": 5
+          }
+        },
+        {
+          "product_id": "B0GQF3J624",
+          "title": "VIP Unicorn Nxt 8W Str 80 Cm | Check-in Polyester Soft Sided 8 Wheels Spinner Trolleys (Large) (RED)",
+          "price": 4399.0,
+          "mrp": 12100.0,
+          "discount_pct": 63.6,
+          "rating": 3.7,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0CBTZTQB6",
+          "title": "VIP Unicorn Nxt 8W Str 69 Cm | Check-in Polyester Soft Sided 8 Wheels Spinner Trolleys (Blue, Medium)",
+          "price": 3999.0,
+          "mrp": 13230.0,
+          "discount_pct": 69.8,
+          "rating": 3.9,
+          "review_count": 2,
+          "sentiment": {
+            "sentiment_score": 1.5,
+            "sentiment_label": "negative",
+            "top_praises": [],
+            "top_complaints": [
+              "Inaccurate product weight description",
+              "Poor build quality",
+              "Difficult return and refund process"
+            ],
+            "aspect_scores": {
+              "wheels": null,
+              "handle": null,
+              "zipper": null,
+              "material": 1.0,
+              "durability": 1.0,
+              "value_for_money": 1.0
+            },
+            "summary": "Customers are highly dissatisfied due to misleading product specifications regarding weight and poor overall material quality. The experience is further worsened by significant challenges encountered during the return and refund process.",
+            "review_count_used": 2
+          }
+        }
+      ]
+    },
+    "Nasher Miles": {
+      "pricing": {
+        "avg_price": 3174.0,
+        "avg_mrp": 16595.0,
+        "avg_discount": 80.9
+      },
+      "ratings": {
+        "avg_rating": 4.22,
+        "total_reviews": 120,
+        "total_products": 10
+      },
+      "sentiment": {
+        "brand_sentiment_score": 5.7,
+        "brand_sentiment_label": "neutral",
+        "brand_top_praises": [
+          "Aesthetic and stylish designs",
+          "Smooth 360-degree maneuverability",
+          "Lightweight build",
+          "Value for money pricing",
+          "Spacious internal organization"
+        ],
+        "brand_top_complaints": [
+          "Poor customer support and warranty service",
+          "Fragile or non-durable handles and zippers",
+          "Inconsistent quality control (damaged/used items)",
+          "Susceptibility to scratches and scuffs",
+          "Missing accessories or components"
+        ],
+        "brand_summary": "Nasher Miles effectively captures the mid-budget segment by leveraging aesthetic design and aggressive discount-driven marketing to drive initial purchases. However, the brand suffers from a disconnect between its premium visual presentation and the functional reliability of its hardware components. Long-term customer loyalty is severely threatened by recurring quality control issues and a widely criticized after-sales support infrastructure.",
+        "value_for_money_score": 7.5,
+        "positioning": "budget",
+        "aspect_scores": {
+          "wheels": 8.5,
+          "handle": 4.0,
+          "zipper": 3.5,
+          "material": 5.0,
+          "durability": 4.5,
+          "value_for_money": 7.0
+        },
+        "anomalies": [
+          "Significant discrepancy between high star ratings (4.2+) and low sentiment scores regarding hardware reliability",
+          "Extreme disparity between average MRP (₹16,595) and selling price (₹3,174) suggesting an artificial discount strategy",
+          "Repeated reports of receiving 'used' or 'damaged' goods despite the brand appearing as new on marketplace channels"
+        ]
+      },
+      "products": [
+        {
+          "product_id": "B09G6ZFJPX",
+          "title": "Nasher Miles Polypropylene 360 Degree Paris Hard-Sided Check-in Luggage 28 inch | 75cm | 8 Wheels Large Trolley Bag for Travel | Suitcase (Dark Green)",
+          "price": 3449.0,
+          "mrp": 17995.0,
+          "discount_pct": 80.8,
+          "rating": 4.3,
+          "review_count": 47,
+          "sentiment": {
+            "sentiment_score": 6.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Smooth and maneuverable 360-degree wheels",
+              "Spacious interior with good organization",
+              "Stylish design and attractive color options",
+              "Lightweight build"
+            ],
+            "top_complaints": [
+              "Poor customer support and warranty service",
+              "Fragile or non-durable wheels and handles",
+              "Material prone to scratches and scuffs",
+              "Inconsistent quality control (received used or damaged items)"
+            ],
+            "aspect_scores": {
+              "wheels": 7.5,
+              "handle": 5.5,
+              "zipper": 5.0,
+              "material": 6.0,
+              "durability": 5.0,
+              "value_for_money": 7.5
+            },
+            "summary": "The Nasher Miles luggage is widely praised for its aesthetic appeal, smooth maneuverability, and spacious design, offering good value for its price. However, customers frequently report significant concerns regarding the long-term durability of hardware and frustratingly poor after-sales support.",
+            "review_count_used": 47
+          }
+        },
+        {
+          "product_id": "B09G71JXVS",
+          "title": "Nasher Miles Paris Hard-Sided Polypropylene Check-in Luggage 24 inch | 65cm | 8 Wheels Medium Trolley Bag for Travel | Suitcase (Navy Blue)",
+          "price": 2999.0,
+          "mrp": 15995.0,
+          "discount_pct": 81.3,
+          "rating": 4.3,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0CGTXL5V1",
+          "title": "Nasher Miles Large Vienna Hard-Sided Polypropylene Double Spinner Check-in Luggage 28 inch | 75cm | 8 Wheels Trolley Bag for Travel | Suitcase (Cream White)",
+          "price": 3499.0,
+          "mrp": 17995.0,
+          "discount_pct": 80.6,
+          "rating": 4.2,
+          "review_count": 45,
+          "sentiment": {
+            "sentiment_score": 6.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Attractive and vibrant color options",
+              "Lightweight and easy to maneuver",
+              "Smooth 8-wheel spinner system",
+              "Good value for the price"
+            ],
+            "top_complaints": [
+              "Missing accessories (luggage covers/items from sets)",
+              "Defective hardware (broken buckles, faulty handles, zippers)",
+              "Product quality inconsistency or damage upon arrival",
+              "Poor quality control and branding details (logo/zippers)"
+            ],
+            "aspect_scores": {
+              "wheels": 8.5,
+              "handle": 4.0,
+              "zipper": 5.5,
+              "material": 7.5,
+              "durability": 6.5,
+              "value_for_money": 8.0
+            },
+            "summary": "Customers generally appreciate the product's aesthetic appeal, lightweight design, and smooth wheel performance, making it a popular choice for the price. However, the experience is frequently marred by quality control issues, missing components, and concerns regarding the long-term durability of handles and zippers.",
+            "review_count_used": 45
+          }
+        },
+        {
+          "product_id": "B09G715R22",
+          "title": "Nasher Miles Paris Hard-Sided Polypropylene Check-in Luggage 24 inch | 65cm | 8 Wheels Medium Trolley Bag for Travel | Suitcase (Peach)",
+          "price": 2999.0,
+          "mrp": 15995.0,
+          "discount_pct": 81.3,
+          "rating": 4.3,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B09G72J5Y6",
+          "title": "Nasher Miles Polypropylene 360 Degree Paris Hard-Sided Cabin Luggage 20 inch | 55cm | 8 Wheels Small Trolley Bag for Travel | Suitcase (Pastel Green)",
+          "price": 2699.0,
+          "mrp": 13995.0,
+          "discount_pct": 80.7,
+          "rating": 4.3,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0BFJ6MFSS",
+          "title": "Nasher Miles Paris Hard-Sided Polypropylene Check-in Luggage 24 inch | 65cm | 8 Wheels Medium Trolley Bag for Travel | Suitcase (Pink)",
+          "price": 2999.0,
+          "mrp": 15995.0,
+          "discount_pct": 81.3,
+          "rating": 4.3,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0D6BS5BGY",
+          "title": "Nasher Miles Krabi Expander Hard-Sided Polypropylene Check-in Luggage 24 inch | 65cm | 8 Wheels Medium Trolley Bag for Travel | Suitcase (White)",
+          "price": 3699.0,
+          "mrp": 16995.0,
+          "discount_pct": 78.2,
+          "rating": 4.3,
+          "review_count": 13,
+          "sentiment": {
+            "sentiment_score": 6.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Sturdy and durable hardshell exterior",
+              "Stylish and unique design",
+              "Value for money at this price point",
+              "Smooth gliding wheels",
+              "Feature-packed including expander and TSA lock"
+            ],
+            "top_complaints": [
+              "Poor interior strap quality and aesthetics",
+              "Low-quality materials reported by some users",
+              "Unhelpful or dismissive customer service",
+              "Issues with zipper functionality",
+              "Warranty exclusions for key components"
+            ],
+            "aspect_scores": {
+              "wheels": 9.0,
+              "handle": null,
+              "zipper": 3.0,
+              "material": 6.0,
+              "durability": 7.0,
+              "value_for_money": 8.0
+            },
+            "summary": "The Nasher Miles Krabi luggage is widely appreciated for its stylish design, smooth maneuverability, and strong value proposition. However, users express significant concerns regarding inconsistent material quality, cheap interior components, and poor after-sales customer support.",
+            "review_count_used": 13
+          }
+        },
+        {
+          "product_id": "B0D9MCK8K4",
+          "title": "Nasher Miles Mexico Hard-Sided Polycarbonate Check-in Luggage 28 inch | 75cm | 8 Wheels Large Trolley Bag for Travel | Suitcase (Navy Blue White)",
+          "price": 3099.0,
+          "mrp": 18995.0,
+          "discount_pct": 83.7,
+          "rating": 3.8,
+          "review_count": 15,
+          "sentiment": {
+            "sentiment_score": 3.2,
+            "sentiment_label": "negative",
+            "top_praises": [
+              "Aesthetically pleasing and premium look",
+              "Smooth 360-degree spinning wheels",
+              "Good initial packaging"
+            ],
+            "top_complaints": [
+              "Defective and fragile trolley handles",
+              "Poor material quality and high susceptibility to scratches",
+              "Unresponsive and ineffective customer service/warranty",
+              "Not worth the price compared to established brands"
+            ],
+            "aspect_scores": {
+              "wheels": 8.0,
+              "handle": 2.5,
+              "zipper": 7.0,
+              "material": 3.0,
+              "durability": 2.5,
+              "value_for_money": 3.0
+            },
+            "summary": "While the product initially impresses customers with its visual design and maneuverability, it suffers from critical functional failures including broken handles and poor material durability. Customer dissatisfaction is further compounded by a lack of effective service and support when these inevitable defects occur.",
+            "review_count_used": 15
+          }
+        },
+        {
+          "product_id": "B0CGTXW8YJ",
+          "title": "Nasher Miles Vienna Hard-Sided Polypropylene Double Spinner Check-in Luggage 28 inch | 75cm | 8 Wheels Large Trolley Bag for Travel | Suitcase (Cool Mint),Green",
+          "price": 3599.0,
+          "mrp": 17995.0,
+          "discount_pct": 80.0,
+          "rating": 4.2,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0CGTX3Z86",
+          "title": "Nasher Miles Cabin Vienna Hard-Sided Polypropylene Luggage 20 inch | 55cm | 8 Wheels Double Spinner Small Trolley Bag for Travel | Suitcase (Purple)",
+          "price": 2699.0,
+          "mrp": 13995.0,
+          "discount_pct": 80.7,
+          "rating": 4.2,
+          "review_count": 0,
+          "sentiment": {}
+        }
+      ]
+    },
+    "Aristocrat": {
+      "pricing": {
+        "avg_price": 2291.0,
+        "avg_mrp": 11666.5,
+        "avg_discount": 79.7
+      },
+      "ratings": {
+        "avg_rating": 4.2,
+        "total_reviews": 314,
+        "total_products": 10
+      },
+      "sentiment": {
+        "brand_sentiment_score": 6.8,
+        "brand_sentiment_label": "positive",
+        "brand_top_praises": [
+          "Excellent value for money",
+          "Smooth and functional wheel mobility",
+          "Stylish and attractive aesthetics",
+          "Lightweight design",
+          "Spacious internal capacity"
+        ],
+        "brand_top_complaints": [
+          "Inconsistent quality control and receiving damaged goods",
+          "Subpar handle and zipper construction",
+          "Durability concerns over long-term usage",
+          "Inaccurate product descriptions and dimension discrepancies",
+          "Poor material quality including flimsy plastics and thin linings"
+        ],
+        "brand_summary": "Aristocrat maintains a strong competitive position in the Indian market by prioritizing affordability and aesthetic appeal, resulting in high customer satisfaction regarding value for money. However, the brand faces significant challenges related to hardware reliability, specifically with zippers and handles, alongside inconsistent quality control during the shipping process. While ideal for casual or short-duration travel, the brand struggles to project an image of long-term durability for frequent or rigorous air travelers.",
+        "value_for_money_score": 9.5,
+        "positioning": "budget",
+        "aspect_scores": {
+          "wheels": 8.5,
+          "handle": 4.5,
+          "zipper": 4.0,
+          "material": 5.0,
+          "durability": 4.5,
+          "value_for_money": 9.5
+        },
+        "anomalies": [
+          "High average star rating (4.2) vs frequent complaints of material defects and hardware failure",
+          "Aggressive discount strategy (79.7%) masks underlying quality control and structural durability issues",
+          "Repeated mentions of receiving damaged goods, suggesting systemic logistics or packaging failures at the warehouse level"
+        ]
+      },
+      "products": [
+        {
+          "product_id": "B0FPXKZ1XV",
+          "title": "Aristocrat Atlas Check-in Trolley Bag 77cm | Large | Hard Luggage | Smooth 8-Wheel Suitcase | Secure Combination Lock with Sturdy Zipper | Full Fabric Convipack | 3-Year Warranty (Pearl White)",
+          "price": 2459.0,
+          "mrp": 10600.0,
+          "discount_pct": 76.8,
+          "rating": 4.0,
+          "review_count": 49,
+          "sentiment": {
+            "sentiment_score": 4.8,
+            "sentiment_label": "neutral",
+            "top_praises": [
+              "Good value for money at the discounted price",
+              "Attractive and vibrant colors",
+              "Smooth 8-wheel mobility",
+              "Spacious interior for travel"
+            ],
+            "top_complaints": [
+              "Received products with scratches or physical defects",
+              "Low-grade, flimsy plastic material",
+              "Poor handle quality and construction",
+              "Misleading product description regarding material and specs"
+            ],
+            "aspect_scores": {
+              "wheels": 8.5,
+              "handle": 3.5,
+              "zipper": 4.0,
+              "material": 3.0,
+              "durability": 3.5,
+              "value_for_money": 6.5
+            },
+            "summary": "While customers appreciate the aesthetic appeal and smooth wheel performance of the Aristocrat Atlas, the product is heavily criticized for inconsistent quality control and cheap, non-durable materials. Many users expressed frustration over receiving damaged goods, suggesting that while it is affordable, it may not be suitable for frequent or rigorous air travel.",
+            "review_count_used": 49
+          }
+        },
+        {
+          "product_id": "B0C1K6D51D",
+          "title": "Aristocrat Large Commander 79Cms Premium Polyester with PVC Coating Soft Sided Check-in 4 Wheels Black Spinner Suitcase",
+          "price": 2469.0,
+          "mrp": 11240.0,
+          "discount_pct": 78.0,
+          "rating": 4.3,
+          "review_count": 45,
+          "sentiment": {
+            "sentiment_score": 7.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Good value for money",
+              "Sturdy and durable build quality",
+              "Lightweight and easy to maneuver",
+              "Adequate storage space for short trips"
+            ],
+            "top_complaints": [
+              "Inaccurate size and dimension descriptions",
+              "Occasional quality control issues with zippers and fabric",
+              "Discrepancies between ordered and received colors",
+              "Handle stability concerns"
+            ],
+            "aspect_scores": {
+              "wheels": 8.5,
+              "handle": 7.0,
+              "zipper": 7.5,
+              "material": 8.0,
+              "durability": 7.5,
+              "value_for_money": 8.8
+            },
+            "summary": "Customers generally perceive the Aristocrat Commander as a high-value, sturdy, and practical luggage option for short-duration travel. While the quality is widely praised, potential buyers should be wary of inconsistencies in product dimensions and occasional color shipping errors.",
+            "review_count_used": 45
+          }
+        },
+        {
+          "product_id": "B0FPXK5JRQ",
+          "title": "Aristocrat Atlas Check-in Trolley Bag 66cm | Medium | Hard Luggage | Smooth 8-Wheel Suitcase | Secure Combination Lock with Sturdy Zipper | Full Fabric Convipack | 3-Year Warranty (Teal Blue)",
+          "price": 1939.0,
+          "mrp": 8490.0,
+          "discount_pct": 77.2,
+          "rating": 4.0,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0C1K4F8NN",
+          "title": "Aristocrat Large Commander 79Cms Premium Polyester with PVC Coating Soft Sided Check-in 4 Wheels Green Spinner Suitcase",
+          "price": 2469.0,
+          "mrp": 11240.0,
+          "discount_pct": 78.0,
+          "rating": 4.3,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0FC6P7WBL",
+          "title": "Aristocrat Comet Check-in Trolley Bag 66cm | Medium | Hard Luggage| Smooth 8-Wheel Suitcase| Combination Lock with Sturdy Zipper | Full Fabric Convipack | 3-Year International Warranty (Blue)",
+          "price": 1769.0,
+          "mrp": 10890.0,
+          "discount_pct": 83.8,
+          "rating": 4.2,
+          "review_count": 44,
+          "sentiment": {
+            "sentiment_score": 6.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Excellent value for money",
+              "Stylish and premium design",
+              "Smooth and easy-to-use 8-wheel spinner system",
+              "Lightweight and portable"
+            ],
+            "top_complaints": [
+              "Inconsistent zipper quality and functionality",
+              "Concerns regarding long-term durability and hardness",
+              "Lock mechanism issues",
+              "Occasional quality control defects upon arrival"
+            ],
+            "aspect_scores": {
+              "wheels": 9.0,
+              "handle": 6.5,
+              "zipper": 5.5,
+              "material": 6.0,
+              "durability": 6.0,
+              "value_for_money": 8.5
+            },
+            "summary": "The Aristocrat Comet trolley is widely appreciated as a stylish and highly affordable travel solution with excellent mobility features. However, users frequently highlight concerns regarding the longevity of the zippers and the overall structural toughness compared to higher-end models.",
+            "review_count_used": 44
+          }
+        },
+        {
+          "product_id": "B0FC6L8H6G",
+          "title": "Aristocrat Comet Set of 2 Trolley Bag 56, 66cm | Small+Medium | Hard Luggage| Smooth 8-Wheel Suitcase| Combination Lock With Sturdy Zipper| Full Fabric Convipack | 3-year International Warranty (Grey)",
+          "price": 2969.0,
+          "mrp": 18880.0,
+          "discount_pct": 84.3,
+          "rating": 4.2,
+          "review_count": 0,
+          "sentiment": {}
+        },
+        {
+          "product_id": "B0FMF1NLBV",
+          "title": "Aristocrat Liberty Set of 3 (Cabin+Medium+Large) Trolley Bag, 58+68+78Cm | Combination Lock | 8 Wheels | 3 Years International Warranty | Jet Black",
+          "price": 4599.0,
+          "mrp": 24775.0,
+          "discount_pct": 81.4,
+          "rating": 4.2,
+          "review_count": 43,
+          "sentiment": {
+            "sentiment_score": 8.2,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Excellent value for money",
+              "Smooth and sturdy wheel performance",
+              "Spacious and practical size variety",
+              "Stylish and attractive design"
+            ],
+            "top_complaints": [
+              "Inaccurate color delivery",
+              "Handle stability and noise issues",
+              "Inferior zipper and lining quality",
+              "Product discrepancies compared to online photos"
+            ],
+            "aspect_scores": {
+              "wheels": 9.0,
+              "handle": 6.5,
+              "zipper": 5.0,
+              "material": 7.5,
+              "durability": 7.0,
+              "value_for_money": 9.5
+            },
+            "summary": "The Aristocrat Liberty set is highly regarded as a budget-friendly option that delivers great value, particularly for its spacious design and smooth wheel movement. While most users are satisfied with the purchase, some inconsistencies regarding color accuracy and minor hardware concerns like zipper and handle quality persist.",
+            "review_count_used": 43
+          }
+        },
+        {
+          "product_id": "B0D6YYTKM2",
+          "title": "Aristocrat Polypropylene Chroma Check-in 66 Cm(Medium) 8 Wheels Spinner Trolley Bags for Travel Hard Case Luggage,Lightweight Bag,Suitcase with Combination Lock & 3 Years Warranty (Black)",
+          "price": 1789.0,
+          "mrp": 9170.0,
+          "discount_pct": 80.5,
+          "rating": 4.2,
+          "review_count": 44,
+          "sentiment": {
+            "sentiment_score": 6.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "High value for money at discounted prices",
+              "Lightweight and spacious design",
+              "Stylish and attractive aesthetics",
+              "Convenient combo set offering multiple bags"
+            ],
+            "top_complaints": [
+              "Prone to surface scratches and material fading",
+              "Poor handle and zipper functionality",
+              "Inconsistent quality control regarding delivery and damaged goods",
+              "Concerns regarding long-term durability"
+            ],
+            "aspect_scores": {
+              "wheels": 6.5,
+              "handle": 4.0,
+              "zipper": 5.5,
+              "material": 5.0,
+              "durability": 5.5,
+              "value_for_money": 8.5
+            },
+            "summary": "The Aristocrat luggage set is widely regarded as a budget-friendly, attractive, and spacious option that offers great value for casual travelers. However, customers frequently report issues with material scratches, subpar hardware like handles and zippers, and inconsistent quality control during shipping.",
+            "review_count_used": 44
+          }
+        },
+        {
+          "product_id": "B0CWSB5B17",
+          "title": "Aristocrat Enigma 52 Cm Polyester Softsided Cabin Size Duffle Bag - Blue",
+          "price": 449.0,
+          "mrp": 2080.0,
+          "discount_pct": 78.4,
+          "rating": 4.3,
+          "review_count": 43,
+          "sentiment": {
+            "sentiment_score": 8.8,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Excellent value for money",
+              "Good material quality and build",
+              "Spacious enough for short 2-3 day trips",
+              "Includes 3-year brand warranty",
+              "Lightweight and easy to carry"
+            ],
+            "top_complaints": [
+              "Smaller than expected",
+              "Lack of internal/secret pockets",
+              "Material quality described as average by some",
+              "Occasional issues with incorrect color delivery",
+              "Not waterproof"
+            ],
+            "aspect_scores": {
+              "wheels": null,
+              "handle": null,
+              "zipper": null,
+              "material": 8.5,
+              "durability": 8.0,
+              "value_for_money": 9.5
+            },
+            "summary": "The Aristocrat Enigma duffle bag is highly regarded by customers as an excellent value-for-money product, perfect for short weekend trips and cabin travel. While most users are satisfied with the material and sturdy build, some suggest that the design could be improved with additional internal pockets and slightly larger dimensions.",
+            "review_count_used": 43
+          }
+        },
+        {
+          "product_id": "B0C8YXBFTQ",
+          "title": "Aristocrat Medium Skyway Size Soft Check in Spinner Luggage (69 Cm)|Spacious Polyester Trolley with 4 Wheels and Combination Lock|Dazzling Teal Blue|Unisex| 3 Years Warranty",
+          "price": 1999.0,
+          "mrp": 9300.0,
+          "discount_pct": 78.5,
+          "rating": 4.3,
+          "review_count": 46,
+          "sentiment": {
+            "sentiment_score": 7.4,
+            "sentiment_label": "positive",
+            "top_praises": [
+              "Excellent value for money",
+              "Spacious internal capacity",
+              "Lightweight design",
+              "Attractive and premium aesthetic",
+              "Smooth wheel movement"
+            ],
+            "top_complaints": [
+              "Inferior quality of inner lining and internal compartments",
+              "Concerns regarding long-term structural durability",
+              "Issues with reverse logistics and return pickup",
+              "Poor zipper quality",
+              "Inconsistent manufacturing quality control"
+            ],
+            "aspect_scores": {
+              "wheels": 7.5,
+              "handle": null,
+              "zipper": 5.5,
+              "material": 6.5,
+              "durability": 6.0,
+              "value_for_money": 8.5
+            },
+            "summary": "Customers generally perceive this product as a highly affordable and spacious luggage option suitable for occasional travel. While praise for its design and value is consistent, several users have highlighted concerns regarding the durability of internal materials and overall build quality.",
+            "review_count_used": 46
+          }
+        }
+      ]
+    }
+  },
+  "agent_insights": {
+    "insights": [
+      {
+        "title": "The 'Rating Mirage' Phenomenon",
+        "detail": "Across all brands, there is a consistent disconnect between high star ratings (4.06–4.26) and low hardware-specific sentiment scores. Customers are effectively rating the 'aesthetic value' and 'initial purchase price' rather than functional longevity, masking systemic failures in critical components like handles and zippers."
+      },
+      {
+        "title": "Pricing Strategy as a Quality Proxy",
+        "detail": "Nasher Miles exhibits the most aggressive pricing manipulation, with an 80.9% discount gap that pushes its MRP to an unrealistic ₹16,595 while selling at ₹3,174. This extreme anchor pricing creates an illusion of a premium product, yet the brand scores a bottom-tier 3.5 in zipper quality and 4.0 in handle reliability."
+      },
+      {
+        "title": "Aristocrat: The Hidden King of Value",
+        "detail": "Despite suffering from the same durability shortcomings as its peers, Aristocrat achieves the highest value-for-money score (9.5) in the landscape. By pricing lower (avg ₹2,291) than even Safari or American Tourister, they manage to align consumer expectations with product reality, making them the most 'honest' brand in the budget segment."
+      },
+      {
+        "title": "Hardware Failure as a Market Standard",
+        "detail": "Handle and zipper integrity is the universal Achilles' heel of the category, with no brand scoring above a 6.5 for zippers and 5.5 for handles. This indicates a widespread industry race-to-the-bottom where manufacturers prioritize lightweight, aesthetic shells over the structural hardware required for actual travel durability."
+      },
+      {
+        "title": "Supply Chain Vulnerability Indicators",
+        "detail": "The recurring complaints of 'received used/scratched' units across Safari, American Tourister, and Nasher Miles suggest a major failure in Amazon India’s return-processing cycle. Brands with high discount rates are failing to distinguish between factory-fresh inventory and returned, degraded units, directly inflating the volume of negative sentiment reports."
+      }
+    ]
+  }
+}

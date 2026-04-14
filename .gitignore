@@ -1,0 +1,28 @@
+# Python environment & cache
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Local secrets & configs
+.env
+amazon_cookies.json
+
+# Logs
+errors.log
+*.log
+
+# Dashboard / Frontend (Node/React/Vite)
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.env
+dashboard/.env.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
